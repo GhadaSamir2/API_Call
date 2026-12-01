@@ -19,6 +19,7 @@ API_Call/
 1. Clone the repository:
 ```bash
 git clone https://github.com/GhadaSamir2/API_Call.git
+
 ```
 
 2. Navigate to the project folder:
@@ -50,6 +51,3 @@ GEMINI_API_KEY=your_api_key_here
 ```bash
  api_call
 ```
-
-
-AI Mentor FCI – Week 3: Your First API Call.
