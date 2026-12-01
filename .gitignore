@@ -1,0 +1,16 @@
+# Environment variables and API keys
+.env
+
+# Virtual environment
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
